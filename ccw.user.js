@@ -1,9 +1,9 @@
 // ==UserScript==
-// @name         KukeChat for CCW
+// @name         KukeChat改进计划
 // @namespace    https://chat-api.kuke.ink/
-// @version      0.8.18
-// @description  重做共创世界网页版的消息中心和动态页，并把 KukeChat 接进共创世界（0.8.18：搜索框彻底替换为同尺寸改造版，全部作品按点赞/评论分页加载；个人主页 KukeChat 卡片本地缓存+延迟挂载；KukeChat 私信入口移到回复我的下面；自动回复强制响铃并修复被 KukeChat 遮挡；KukeChat 停靠层级压低；原生分享一键全部分享；保留全部旧功能）。
-// @author       kukemc / 本机修改版
+// @version      1.0
+// @description  重做共创世界网页版的消息中心和动态页，并把 KukeChat 接进共创世界，将此脚本进行优化并改造
+// @author       原作者：酷可MC/ 改编：AC小天
 // @match        https://www.ccw.site/*
 // @match        https://learn.ccw.site/*
 // @run-at       document-start
